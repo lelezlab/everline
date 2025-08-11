@@ -1,0 +1,65 @@
+# Xcode
+############################
+xcuserdata/
+project.xcworkspace/xcuserdata/
+DerivedData/
+*.xcuserstate
+*.xccheckout
+*.xctimeline
+*.xcscmblueprint
+
+# Archives & Symbols
+*.xcarchive
+*.dSYM
+*.app.dSYM.zip
+
+############################
+# Build products
+############################
+build/
+Build/
+*.ipa
+
+############################
+# Swift Package Manager
+############################
+.build/
+.swiftpm/xcode/*
+# Keep the resolved graph in source control
+!Package.resolved
+
+############################
+# CocoaPods
+############################
+Pods/
+# Podfile.lock should be committed to ensure reproducible builds
+
+############################
+# Carthage
+############################
+Carthage/Build/
+
+############################
+# fastlane
+############################
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**
+
+############################
+# Provisioning / Signing
+############################
+*.mobileprovision
+*.provisionprofile
+
+############################
+# macOS miscellaneous
+############################
+.DS_Store
+.AppleDouble
+.LSOverride
+
+############################
+# Thumbnails / metadata
+############################
+._*
